@@ -12,8 +12,8 @@ Student ID:2025001231
 
 ## Files
 
-- q1_add_carry.asm
-- q2_complement.asm
-- q3_even_odd.asm
+- q1__add_carry.asm
+- q2__complement.asm
+- q3__even_odd.asm
 
 All programs were tested using GNUSim8085.
