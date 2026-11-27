@@ -1,2 +1,19 @@
-# 8085-assignment-2025001231
-Intel 8085 Assembly Language Assignment.
+# Intel 8085 Assembly Language Assignment
+
+Student Name: Ghena Mohammad Hany
+Section: 2
+Student ID:2025001231
+
+## Tasks
+
+- Q1: 8-Bit Addition with Carry
+- Q2: 1's Complement and 2's Complement
+- Q3: Even and Odd Counting
+
+## Files
+
+- q1_add_carry.asm
+- q2_complement.asm
+- q3_even_odd.asm
+
+All programs were tested using GNUSim8085.
